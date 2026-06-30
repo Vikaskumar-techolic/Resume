@@ -1,5 +1,4 @@
 # Resume
-This basic source code for you to create the digital CV
 <!DOCTYPE html>
 <html lang="en">
   <head>
